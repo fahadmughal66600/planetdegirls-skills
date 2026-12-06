@@ -5,7 +5,9 @@ description: Brand guidelines for Planet De Girls (planetdegirls.pk), a Lahore l
 
 # Planet De Girls brand
 
-Planet De Girls sells everyday bras, panties and accessories online from Lahore, Pakistan, in PKR. The store promises good quality, fair prices, discreet packaging and delivery to the door. The brand is light mode only: never produce dark mode or dark-background designs.
+Planet De Girls sells everyday bras, panties and accessories online from Lahore, Pakistan, in PKR. The store promises good quality, fair prices, discreet packaging and delivery to the door.
+
+**Contact: phone and WhatsApp 0317 4342701.** Use this number on end screens, ads and inserts wherever a contact is needed. Write it as `0317 4342701`. The brand is light mode only: never produce dark mode or dark-background designs.
 
 Files in this skill:
 - `assets/logo.png`: the one approved logo, transparent PNG (202 x 191 px).
@@ -83,8 +85,11 @@ These rules come from the owner's direct feedback on earlier work. Follow them e
 
 - **Get the script approved before any voiceover.** Show the script first and wait for a clear yes. Only then generate text to speech, and make only one voiceover unless the owner asks for more.
 - **Language: everyday Pakistani Urdu.** Not formal, bookish ("thos") Urdu. Mix in the English words people actually say (comfortable, soft cotton, discount, packing, order). The tone is helpful first, with a light sales push: like a friend giving good advice, never pushy or loud.
-- **Pakistani accent.** Use the voice the owner names. Write the voiceover script in Urdu script (نستعلیق), which Urdu voices pronounce more accurately than Roman Urdu.
+- **Pakistani accent, Roman Urdu script for TTS.** Use the voice the owner names (the owner liked ElevenLabs voice Saira, `hA0RyxVmITMttngSpcOF`, model `eleven_v3`). Send the voiceover text to text to speech in Roman Urdu, not Urdu script: with Urdu script the voice mispronounced English words ("packs" came out as "pecks"); the Roman Urdu take was approved as "awesome".
 - **Numbers: digits in captions, words in the voiceover.** On-screen captions and text always show numbers as digits: "4 aur 6", "50%", "30 se 50", "Rs. 3,000". Never spell them out on screen ("chaar aur chhe" is wrong in a caption). The voiceover script keeps numbers as words (chaar, chhe, pachaas, teen hazaar) so the voice says them in Urdu. Keep two versions of every line: caption text with digits, voiceover text with words.
+- **Icons where they help.** Pair each benefit with a simple line icon in deep rose (box for discreet packing, truck for delivery, lock for privacy, ruler for sizes, tag for price, chat bubble for WhatsApp).
+- **Always end with an end screen.** Logo, a short call to action ("Aaj hi order karein"), a few product thumbnails, `planetdegirls.pk`, a deep rose "Shop now" button, "WhatsApp / Call 0317 4342701", and a short trust line (discreet packing, home delivery). Hold it on screen at least 2 seconds after the last line.
+- **Vertical reels are 1080 x 1920.** Keep text and key content between y 288 and 1248 so Instagram and Facebook overlays do not cover it.
 
 ## Checklist before delivering
 
@@ -93,4 +98,4 @@ These rules come from the owner's direct feedback on earlier work. Follow them e
 3. Headlines Playfair Display, everything else Plus Jakarta Sans.
 4. Tone warm and non-suggestive, prices in `Rs.` format.
 5. Posts and ads: modern and creative, unique per product, real single-product photos (more than one where it fits), Facebook ads 1:1, no empty bands anywhere on the canvas.
-6. Reels and video: script approved before the voiceover, everyday Pakistani Urdu, captions show numbers as digits, voiceover says them as words.
+6. Reels and video: script approved before the voiceover, everyday Pakistani Urdu, Roman Urdu text sent to TTS, captions show numbers as digits, voiceover says them as words, icons on benefits, end screen with logo, website, Shop now and 0317 4342701.
