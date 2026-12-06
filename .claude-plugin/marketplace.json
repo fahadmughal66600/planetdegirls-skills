@@ -1,0 +1,14 @@
+{
+  "name": "planetdegirls-skills",
+  "description": "Claude skills for planetdegirls.pk, a lingerie store in Lahore, Pakistan",
+  "owner": {
+    "name": "Planet De Girls"
+  },
+  "plugins": [
+    {
+      "name": "planetdegirls",
+      "source": "./plugins/planetdegirls",
+      "description": "Planet De Girls store skills. Currently includes the brand guidelines skill."
+    }
+  ]
+}
