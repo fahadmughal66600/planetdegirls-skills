@@ -1,0 +1,19 @@
+/* Planet De Girls design tokens. Light mode only. */
+:root {
+  --pdg-pink: #E82888;      /* logo figure, large headings (24px+), icons, decorative shapes. Not for small text. */
+  --pdg-charcoal: #383838;  /* body text, logo lettering */
+  --pdg-rose: #B5126A;      /* buttons, links, small pink text, banners (white text 6.4:1) */
+  --pdg-blush: #FDE6F1;     /* section backgrounds, badges, image placeholders */
+  --pdg-mist: #F6F1F3;      /* cards, table headers */
+  --pdg-line: #EBDDE4;      /* borders */
+  --pdg-muted: #6B6B6B;     /* captions (5.3:1 on white) */
+  --pdg-white: #FFFFFF;     /* page background */
+
+  --pdg-font-display: "Playfair Display", Georgia, serif;
+  --pdg-font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+
+  --pdg-radius-button: 8px;
+  --pdg-radius-card: 12px;
+  color-scheme: light;
+}
+/* Google Fonts: Playfair Display 500, 600, 500 italic; Plus Jakarta Sans 400, 600, 700 */
