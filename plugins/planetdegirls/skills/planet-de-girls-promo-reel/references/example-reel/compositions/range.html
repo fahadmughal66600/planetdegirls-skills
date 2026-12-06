@@ -1,0 +1,35 @@
+<template>
+  <style>
+    @font-face { font-family: "Plus Jakarta Sans"; src: url("assets/fonts/PlusJakartaSans.ttf"); font-weight: 200 800; }
+    #root { position: absolute; inset: 0; background: #FDE6F1; overflow: hidden; font-family: "Plus Jakarta Sans", sans-serif; color: #383838; }
+    #range-head { position: absolute; left: 0; right: 0; top: 300px; text-align: center; font-family: "Playfair Display", serif; font-weight: 500; font-size: 76px; line-height: 84px; }
+    #range-head em { color: #E82888; }
+    .range-row { position: absolute; left: 140px; width: 800px; height: 210px; background: #FFFFFF; border-radius: 28px; display: flex; align-items: center; gap: 36px; padding: 0 28px; box-shadow: 0 18px 40px rgba(181, 18, 106, 0.12); }
+    .range-row img, .range-icon { width: 160px; height: 160px; border-radius: 20px; object-fit: cover; object-position: 50% 60%; flex-shrink: 0; }
+    .range-icon { background: #F6F1F3; display: flex; align-items: center; justify-content: center; }
+    .range-label { font-family: "Playfair Display", serif; font-size: 72px; line-height: 80px; color: #383838; }
+    #range-r1 { top: 470px; }
+    #range-r2 { top: 710px; }
+    #range-r3 { top: 950px; }
+    #range-cap { position: absolute; left: 0; right: 0; top: 1180px; display: flex; justify-content: center; align-items: center; gap: 12px; font-size: 40px; font-weight: 700; color: #B5126A; }
+  </style>
+  <div id="root" data-composition-id="range" data-width="1080" data-height="1920">
+    <h2 id="range-head">Rozana ke liye <em>comfort</em></h2>
+    <div id="range-r1" class="range-row"><img src="assets/img/lycra-blue.jpg" alt="" /><div class="range-label">Bras</div></div>
+    <div id="range-r2" class="range-row"><img src="assets/img/panties-a.jpg" alt="" style="object-position: 20% 20%" /><div class="range-label">Panties</div></div>
+    <div id="range-r3" class="range-row">
+      <div class="range-icon"><svg width="84" height="84" viewBox="0 0 24 24" fill="none" stroke="#B5126A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg></div>
+      <div class="range-label">Accessories</div>
+    </div>
+    <div id="range-cap"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#B5126A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.5-9.2C1 8.3 3.2 5 6.6 5c2.1 0 3.4 1.2 5.4 3.2C14 6.2 15.3 5 17.4 5 20.8 5 23 8.3 21.5 11.8 19.5 16.4 12 21 12 21z"></path></svg>Sab ek hi jagah</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#range-head", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.05);
+    tl.fromTo("#range-r1", { opacity: 0, x: -120 }, { opacity: 1, x: 0, duration: 0.55, ease: "power3.out" }, 0.6);
+    tl.fromTo("#range-r2", { opacity: 0, x: 120 }, { opacity: 1, x: 0, duration: 0.55, ease: "power3.out" }, 1.6);
+    tl.fromTo("#range-r3", { opacity: 0, x: -120 }, { opacity: 1, x: 0, duration: 0.55, ease: "power3.out" }, 2.75);
+    tl.fromTo("#range-cap", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out" }, 3.6);
+    window.__timelines["range"] = tl;
+  </script>
+</template>

@@ -1,0 +1,36 @@
+<template>
+  <style>
+    @font-face { font-family: "Plus Jakarta Sans"; src: url("assets/fonts/PlusJakartaSans.ttf"); font-weight: 200 800; }
+    #root { position: absolute; inset: 0; background: #FFFFFF; overflow: hidden; font-family: "Plus Jakarta Sans", sans-serif; color: #383838; }
+    #hook-blob { position: absolute; left: -180px; top: 180px; width: 1440px; height: 1000px; border-radius: 50%; background: #FDE6F1; }
+    .hook-card { position: absolute; width: 360px; height: 450px; border-radius: 28px; overflow: hidden; border: 10px solid #FFFFFF; box-shadow: 0 30px 60px rgba(181, 18, 106, 0.18); background: #FFFFFF; }
+    .hook-card img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; display: block; }
+    #hook-c1 { left: 90px; top: 380px; }
+    #hook-c2 { left: 360px; top: 320px; z-index: 2; }
+    #hook-c3 { left: 630px; top: 380px; }
+    #hook-eyebrow { position: absolute; left: 0; right: 0; top: 860px; text-align: center; font-size: 34px; font-weight: 700; letter-spacing: 6px; color: #B5126A; }
+    #hook-title { position: absolute; left: 0; right: 0; top: 910px; text-align: center; font-family: "Playfair Display", serif; font-weight: 500; font-size: 104px; line-height: 116px; color: #383838; }
+    #hook-title em { color: #E82888; }
+    #hook-logo { position: absolute; left: 470px; top: 1060px; width: 140px; height: auto; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <div id="hook-blob" data-layout-ignore></div>
+    <div id="hook-c1" class="hook-card"><img src="assets/img/cotton-floral.jpg" alt="" /></div>
+    <div id="hook-c2" class="hook-card"><img src="assets/img/lycra-red.jpg" alt="" /></div>
+    <div id="hook-c3" class="hook-card"><img src="assets/img/malai-polka.jpg" alt="" /></div>
+    <div id="hook-eyebrow">ASSALAM-O-ALAIKUM</div>
+    <h1 id="hook-title">Planet <em>De</em> Girls</h1>
+    <img id="hook-logo" src="assets/logo.png" alt="Planet De Girls" />
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#hook-c1", { rotation: -12, x: 40, y: 30 }, { rotation: -8, x: 0, y: 0, duration: 0.9, ease: "power3.out" }, 0);
+    tl.fromTo("#hook-c3", { rotation: 12, x: -40, y: 30 }, { rotation: 8, x: 0, y: 0, duration: 0.9, ease: "power3.out" }, 0);
+    tl.fromTo("#hook-c2", { scale: 0.94, y: 20 }, { scale: 1, y: 0, duration: 0.9, ease: "power3.out" }, 0);
+    tl.fromTo("#hook-title", { scale: 0.96 }, { scale: 1, duration: 1.2, ease: "power2.out" }, 0);
+    tl.fromTo("#hook-eyebrow", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, 0.15);
+    tl.fromTo("#hook-logo", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.7)" }, 1.55);
+    tl.to("#hook-c2", { y: -12, duration: 2.4, ease: "sine.inOut" }, 1.0);
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

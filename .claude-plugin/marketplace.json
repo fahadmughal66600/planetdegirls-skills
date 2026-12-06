@@ -8,7 +8,7 @@
     {
       "name": "planetdegirls",
       "source": "./plugins/planetdegirls",
-      "description": "Planet De Girls store skills. Currently includes the brand guidelines skill."
+      "description": "Planet De Girls store skills. Brand guidelines and promo reel skills."
     }
   ]
 }

@@ -7,6 +7,7 @@ Claude skills for [planetdegirls.pk](https://planetdegirls.pk), a lingerie store
 | Skill | What it does |
 | --- | --- |
 | [`planet-de-girls-brand`](plugins/planetdegirls/skills/planet-de-girls-brand) | Logo rules, colors, fonts, voice and UI rules. Use it for banners, product pages, emails, social posts, ad copy and theme changes. |
+| [`planet-de-girls-promo-reel`](plugins/planetdegirls/skills/planet-de-girls-promo-reel) | Vertical promo reels: approved Roman Urdu script, one ElevenLabs voiceover, HyperFrames video with icons and an end screen. Uses the brand skill. Version 1, still being improved. |
 
 More skills will be added here over time. They all ship in one plugin called `planetdegirls`, so installing it once gives you every skill.
 

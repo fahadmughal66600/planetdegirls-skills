@@ -1,0 +1,41 @@
+<template>
+  <style>
+    @font-face { font-family: "Plus Jakarta Sans"; src: url("assets/fonts/PlusJakartaSans.ttf"); font-weight: 200 800; }
+    #root { position: absolute; inset: 0; background: #FFFFFF; overflow: hidden; font-family: "Plus Jakarta Sans", sans-serif; color: #383838; }
+    .del-step { position: absolute; left: 140px; width: 800px; display: flex; align-items: center; gap: 36px; }
+    .del-icon { width: 200px; height: 200px; border-radius: 50%; background: #FDE6F1; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .del-text b { display: block; font-family: "Playfair Display", serif; font-weight: 500; font-size: 72px; line-height: 80px; color: #383838; }
+    .del-text span { display: block; font-size: 32px; line-height: 42px; color: #6B6B6B; margin-top: 6px; }
+    #del-s1 { top: 330px; }
+    #del-s2 { top: 600px; }
+    #del-line { position: absolute; left: 239px; top: 540px; width: 2px; height: 60px; background: #F3B4D2; }
+    #del-free { position: absolute; left: 140px; top: 880px; width: 800px; height: 340px; border-radius: 32px; background: #B5126A; color: #FFFFFF; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; box-shadow: 0 24px 60px rgba(181, 18, 106, 0.3); }
+    #del-free small { font-size: 30px; font-weight: 700; letter-spacing: 4px; }
+    #del-free b { font-family: "Playfair Display", serif; font-weight: 500; font-size: 100px; line-height: 108px; }
+    #del-free span { font-size: 40px; font-weight: 700; }
+  </style>
+  <div id="root" data-composition-id="delivery" data-width="1080" data-height="1920">
+    <div id="del-s1" class="del-step">
+      <div class="del-icon"><svg width="96" height="96" viewBox="0 0 24 24" fill="none" stroke="#B5126A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"></path><path d="M3 8l9 5 9-5M12 13v8"></path></svg></div>
+      <div class="del-text"><b>Discreet packing</b><span>Plain box, koi label nahi</span></div>
+    </div>
+    <div id="del-line" data-layout-ignore></div>
+    <div id="del-s2" class="del-step">
+      <div class="del-icon"><svg width="96" height="96" viewBox="0 0 24 24" fill="none" stroke="#B5126A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h13v10H1zM14 10h4l3 3v3h-7"></path><circle cx="5.5" cy="18" r="2"></circle><circle cx="17.5" cy="18" r="2"></circle></svg></div>
+      <div class="del-text"><b>Ghar tak delivery</b><span>Seedha aap ke darwaze tak</span></div>
+    </div>
+    <div id="del-free"><small>FREE SHIPPING</small><b>Rs. 3,000+</b><span>ke orders par</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#del-s1 .del-icon", { scale: 0 }, { scale: 1, duration: 0.45, ease: "back.out(1.8)" }, 0.15);
+    tl.fromTo("#del-s1 .del-text", { opacity: 0, x: 40 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, 0.3);
+    tl.fromTo("#del-line", { scaleY: 0, transformOrigin: "top" }, { scaleY: 1, duration: 0.4, ease: "power2.out" }, 2.6);
+    tl.fromTo("#del-s2 .del-icon", { scale: 0 }, { scale: 1, duration: 0.45, ease: "back.out(1.8)" }, 2.9);
+    tl.fromTo("#del-s2 .del-text", { opacity: 0, x: 40 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, 3.05);
+    tl.fromTo("#del-s2 svg", { x: -30 }, { x: 0, duration: 0.8, ease: "power2.out" }, 2.95);
+    tl.fromTo("#del-free", { opacity: 0, y: 120 }, { opacity: 1, y: 0, duration: 0.55, ease: "power3.out" }, 4.9);
+    tl.fromTo("#del-free b", { scale: 0.8 }, { scale: 1, duration: 0.6, ease: "back.out(2)" }, 5.1);
+    window.__timelines["delivery"] = tl;
+  </script>
+</template>

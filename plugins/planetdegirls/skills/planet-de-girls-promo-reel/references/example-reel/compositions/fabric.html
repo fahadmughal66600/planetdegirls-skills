@@ -1,0 +1,49 @@
+<template>
+  <style>
+    @font-face { font-family: "Plus Jakarta Sans"; src: url("assets/fonts/PlusJakartaSans.ttf"); font-weight: 200 800; }
+    #root { position: absolute; inset: 0; background: #FFFFFF; overflow: hidden; font-family: "Plus Jakarta Sans", sans-serif; color: #383838; }
+    #fab-ring { position: absolute; left: 140px; top: 220px; width: 800px; height: 800px; border-radius: 50%; border: 2px solid #F3B4D2; }
+    #fab-arch { position: absolute; left: 240px; top: 300px; width: 600px; height: 650px; border-radius: 310px 310px 32px 32px; overflow: hidden; border: 10px solid #FFFFFF; box-shadow: 0 30px 70px rgba(181, 18, 106, 0.2); background: #FDE6F1; }
+    .fab-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; }
+    .fab-label { position: absolute; left: 0; right: 0; top: 975px; display: flex; justify-content: center; align-items: center; gap: 18px; font-family: "Playfair Display", serif; font-size: 80px; line-height: 90px; color: #383838; }
+    .fab-label em { color: #E82888; }
+    .fab-ico { flex-shrink: 0; }
+    #fab-sizes { position: absolute; left: 120px; right: 120px; top: 1070px; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+    #fab-sizes-title { font-size: 44px; font-weight: 800; color: #B5126A; display: flex; align-items: center; gap: 12px; }
+    #fab-chips { display: flex; gap: 8px; }
+    .fab-chip { width: 62px; height: 56px; border-radius: 10px; border: 2px solid #B5126A; display: flex; align-items: center; justify-content: center; font-size: 28px; font-weight: 700; color: #B5126A; background: #FFFFFF; }
+  </style>
+  <div id="root" data-composition-id="fabric" data-width="1080" data-height="1920">
+    <div id="fab-ring" data-layout-ignore></div>
+    <div id="fab-arch">
+      <img id="fab-i1" class="fab-img" src="assets/img/cotton-floral.jpg" alt="Soft cotton bra" />
+      <img id="fab-i2" class="fab-img" src="assets/img/malai-polka.jpg" alt="Malai jersey bra" />
+      <img id="fab-i3" class="fab-img" src="assets/img/lycra-blue.jpg" alt="Lace bra" />
+    </div>
+    <div id="fab-l1" class="fab-label"><svg class="fab-ico" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#B5126A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14z"></path><path d="M5 19l8-8"></path></svg>Soft <em>cotton</em></div>
+    <div id="fab-l2" class="fab-label"><svg class="fab-ico" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#B5126A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18"></path><path d="M7 8l-4 4 4 4"></path><path d="M17 8l4 4-4 4"></path></svg>Stretchy <em>malai jersey</em></div>
+    <div id="fab-l3" class="fab-label"><svg class="fab-ico" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#B5126A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.5"></circle><path d="M12 3a3 3 0 0 1 0 6 3 3 0 0 1 0-6zM12 15a3 3 0 0 1 0 6 3 3 0 0 1 0-6zM3 12a3 3 0 0 1 6 0 3 3 0 0 1-6 0zM15 12a3 3 0 0 1 6 0 3 3 0 0 1-6 0z"></path></svg>Khoobsurat <em>lace</em></div>
+    <div id="fab-sizes">
+      <div id="fab-sizes-title"><svg class="fab-ico" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#B5126A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17L17 3l4 4L7 21z"></path><path d="M7 13l2 2M10 10l2 2M13 7l2 2"></path></svg>Size 30 se 50</div>
+      <div id="fab-chips">
+        <div class="fab-chip">30</div><div class="fab-chip">32</div><div class="fab-chip">34</div><div class="fab-chip">36</div><div class="fab-chip">38</div><div class="fab-chip">40</div><div class="fab-chip">42</div><div class="fab-chip">44</div><div class="fab-chip">46</div><div class="fab-chip">48</div><div class="fab-chip">50</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#fab-arch", { opacity: 0, y: 60, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.6, ease: "power3.out" }, 0);
+    tl.fromTo("#fab-ring", { scale: 0.85, opacity: 0 }, { scale: 1, opacity: 1, duration: 1.2, ease: "power2.out" }, 0);
+    tl.fromTo("#fab-i1", { scale: 1.12 }, { scale: 1, duration: 1.6, ease: "power2.out" }, 0);
+    tl.fromTo("#fab-l1", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, 0.2);
+    tl.to("#fab-l1", { opacity: 0, duration: 0.15 }, 0.95);
+    tl.fromTo("#fab-i2", { opacity: 0, scale: 1.12 }, { opacity: 1, scale: 1, duration: 0.45, ease: "power2.out" }, 1.1);
+    tl.fromTo("#fab-l2", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, 1.15);
+    tl.to("#fab-l2", { opacity: 0, duration: 0.15 }, 2.35);
+    tl.fromTo("#fab-i3", { opacity: 0, scale: 1.12 }, { opacity: 1, scale: 1, duration: 0.45, ease: "power2.out" }, 2.5);
+    tl.fromTo("#fab-l3", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, 2.55);
+    tl.fromTo("#fab-sizes", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 3.95);
+    tl.fromTo(".fab-chip", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.3, stagger: 0.07, ease: "back.out(2)" }, 4.05);
+    window.__timelines["fabric"] = tl;
+  </script>
+</template>

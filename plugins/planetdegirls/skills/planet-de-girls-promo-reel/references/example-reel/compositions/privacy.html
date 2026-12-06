@@ -1,0 +1,24 @@
+<template>
+  <style>
+    @font-face { font-family: "Plus Jakarta Sans"; src: url("assets/fonts/PlusJakartaSans.ttf"); font-weight: 200 800; }
+    #root { position: absolute; inset: 0; background: #FDE6F1; overflow: hidden; font-family: "Plus Jakarta Sans", sans-serif; color: #383838; }
+    #priv-circle { position: absolute; left: 140px; top: 260px; width: 800px; height: 800px; border-radius: 50%; background: #FFFFFF; }
+    #priv-icon { position: absolute; left: 460px; top: 380px; width: 160px; height: 160px; border-radius: 50%; background: #FDE6F1; display: flex; align-items: center; justify-content: center; }
+    #priv-l1 { position: absolute; left: 0; right: 0; top: 600px; text-align: center; font-family: "Playfair Display", serif; font-style: italic; font-weight: 500; font-size: 96px; line-height: 108px; color: #383838; }
+    #priv-l2 { position: absolute; left: 0; right: 0; top: 720px; text-align: center; font-family: "Playfair Display", serif; font-style: italic; font-weight: 500; font-size: 96px; line-height: 108px; color: #E82888; }
+  </style>
+  <div id="root" data-composition-id="privacy" data-width="1080" data-height="1920">
+    <div id="priv-circle" data-layout-ignore></div>
+    <div id="priv-icon"><svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#B5126A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg></div>
+    <div id="priv-l1">Aap ki privacy,</div>
+    <div id="priv-l2">hamari zimmedari.</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#priv-circle", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.6, ease: "power3.out" }, 0);
+    tl.fromTo("#priv-icon", { scale: 0, rotation: -20 }, { scale: 1, rotation: 0, duration: 0.5, ease: "back.out(2)" }, 0.1);
+    tl.fromTo("#priv-l1", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.25);
+    tl.fromTo("#priv-l2", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 1.15);
+    window.__timelines["privacy"] = tl;
+  </script>
+</template>

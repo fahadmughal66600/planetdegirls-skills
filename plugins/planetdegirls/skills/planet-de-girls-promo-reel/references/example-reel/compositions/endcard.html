@@ -1,0 +1,45 @@
+<template>
+  <style>
+    @font-face { font-family: "Plus Jakarta Sans"; src: url("assets/fonts/PlusJakartaSans.ttf"); font-weight: 200 800; }
+    #root { position: absolute; inset: 0; background: #FFFFFF; overflow: hidden; font-family: "Plus Jakarta Sans", sans-serif; color: #383838; }
+    #end-blob { position: absolute; left: -200px; top: 1050px; width: 1480px; height: 1100px; border-radius: 50%; background: #FDE6F1; }
+    #end-logo { position: absolute; left: 430px; top: 300px; width: 220px; height: auto; }
+    #end-order { position: absolute; left: 0; right: 0; top: 540px; text-align: center; font-family: "Playfair Display", serif; font-weight: 500; font-size: 88px; line-height: 96px; color: #383838; }
+    #end-order em { color: #E82888; }
+    #end-thumbs { position: absolute; left: 0; right: 0; top: 680px; display: flex; justify-content: center; gap: 18px; }
+    .end-thumb { width: 170px; height: 170px; border-radius: 50%; overflow: hidden; border: 6px solid #FFFFFF; box-shadow: 0 12px 28px rgba(181, 18, 106, 0.16); }
+    .end-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; display: block; }
+    #end-url { position: absolute; left: 0; right: 0; top: 900px; text-align: center; font-size: 60px; font-weight: 800; color: #383838; letter-spacing: -1px; }
+    #end-btn { position: absolute; left: 340px; top: 1010px; width: 400px; height: 104px; border-radius: 12px; background: #B5126A; color: #FFFFFF; display: flex; align-items: center; justify-content: center; gap: 14px; font-size: 40px; font-weight: 800; }
+    #end-phone { position: absolute; left: 0; right: 0; top: 1136px; display: flex; justify-content: center; align-items: center; gap: 14px; font-size: 40px; font-weight: 800; color: #383838; }
+    #end-phone span { font-size: 28px; font-weight: 700; color: #B5126A; letter-spacing: 1px; }
+    #end-trust { position: absolute; left: 0; right: 0; top: 1200px; text-align: center; font-size: 28px; font-weight: 600; color: #6B6B6B; }
+  </style>
+  <div id="root" data-composition-id="endcard" data-width="1080" data-height="1920">
+    <div id="end-blob" data-layout-ignore></div>
+    <img id="end-logo" src="assets/logo.png" alt="Planet De Girls" />
+    <div id="end-order">Aaj hi <em>order</em> karein</div>
+    <div id="end-thumbs">
+      <div class="end-thumb"><img src="assets/img/cotton-tropical.jpg" alt="" /></div>
+      <div class="end-thumb"><img src="assets/img/lycra-olive.jpg" alt="" /></div>
+      <div class="end-thumb"><img src="assets/img/malai-stars.jpg" alt="" /></div>
+      <div class="end-thumb"><img src="assets/img/cotton-navy.jpg" alt="" /></div>
+    </div>
+    <div id="end-url">planetdegirls.pk</div>
+    <div id="end-btn">Shop now <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></div>
+    <div id="end-phone"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#B5126A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"></path><path d="M9 9.5c.5 2 2.5 4 4.5 4.5l1.2-1.2 2 1-.6 1.8c-3.4.2-7.9-4.3-7.7-7.7L10.3 7l1 2-1.3 1.2"></path></svg><span>WHATSAPP / CALL</span> 0317 4342701</div>
+    <div id="end-trust">Discreet packing · Ghar tak delivery</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#end-logo", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.7)" }, 0);
+    tl.fromTo("#end-order", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.fromTo(".end-thumb", { opacity: 0, y: 40, scale: 0.8 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, stagger: 0.1, ease: "back.out(1.8)" }, 0.6);
+    tl.fromTo("#end-url", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 1.35);
+    tl.fromTo("#end-btn", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, 1.75);
+    tl.fromTo("#end-phone", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, 1.95);
+    tl.fromTo("#end-trust", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 2.15);
+    tl.to("#end-btn", { scale: 1.05, duration: 0.5, yoyo: true, repeat: 3, ease: "sine.inOut" }, 2.4);
+    window.__timelines["endcard"] = tl;
+  </script>
+</template>
