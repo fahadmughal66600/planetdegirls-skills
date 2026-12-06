@@ -79,6 +79,13 @@ These rules come from the owner's direct feedback on earlier work. Follow them e
 - **No empty space.** Fill the whole canvas with a balanced composition. Before delivering, add up where each column and photo ends and check the lower third in particular. If a band is empty, fill it with useful content such as more product swatches, sizes or reassurance, or rebalance the layout. Never leave a blank strip above the footer.
 - **Facts come from the store.** Take price, compare-at price, sizes, cup sizes and material claims from Shopify. Discount percentages and per-bra prices are worked out by rounding: say so to the owner. When a pack is sold as assorted, add a small "Prints are assorted and may vary" line if the photos show specific prints.
 
+## Reels, video and voiceover (owner's corrections)
+
+- **Get the script approved before any voiceover.** Show the script first and wait for a clear yes. Only then generate text to speech, and make only one voiceover unless the owner asks for more.
+- **Language: everyday Pakistani Urdu.** Not formal, bookish ("thos") Urdu. Mix in the English words people actually say (comfortable, soft cotton, discount, packing, order). The tone is helpful first, with a light sales push: like a friend giving good advice, never pushy or loud.
+- **Pakistani accent.** Use the voice the owner names. Write the voiceover script in Urdu script (نستعلیق), which Urdu voices pronounce more accurately than Roman Urdu.
+- **Numbers: digits in captions, words in the voiceover.** On-screen captions and text always show numbers as digits: "4 aur 6", "50%", "30 se 50", "Rs. 3,000". Never spell them out on screen ("chaar aur chhe" is wrong in a caption). The voiceover script keeps numbers as words (chaar, chhe, pachaas, teen hazaar) so the voice says them in Urdu. Keep two versions of every line: caption text with digits, voiceover text with words.
+
 ## Checklist before delivering
 
 1. Logo unchanged, on an allowed background, large enough.
@@ -86,3 +93,4 @@ These rules come from the owner's direct feedback on earlier work. Follow them e
 3. Headlines Playfair Display, everything else Plus Jakarta Sans.
 4. Tone warm and non-suggestive, prices in `Rs.` format.
 5. Posts and ads: modern and creative, unique per product, real single-product photos (more than one where it fits), Facebook ads 1:1, no empty bands anywhere on the canvas.
+6. Reels and video: script approved before the voiceover, everyday Pakistani Urdu, captions show numbers as digits, voiceover says them as words.
