@@ -64,9 +64,25 @@ Suggested lines in the same tone (proposals, confirm with the owner before using
 - Cards: white, 1 px `#EBDDE4` border, 12 px radius. Product photo placeholder is blush.
 - Put privacy and free-shipping reassurance near the buy button.
 
+## Social posts and ads (owner's corrections)
+
+These rules come from the owner's direct feedback on earlier work. Follow them every time.
+
+- **Never simple or plain.** A flat layout with a placeholder or a single centred photo was rejected as "too simple". Every post and ad must look modern, editorial and creative: layered shapes (arches, circles, blush blobs), oversized display type (a huge Playfair italic number or percentage), overlapping photos, rotated stickers or ribbon tags, soft shadows.
+- **Facebook ads are 1:1, 1080 x 1080 px** unless the owner asks for another size. Instagram feed posts may be 4:5 (1080 x 1350).
+- **Every product gets its own unique design.** Never reuse one template and only swap the text, photo and price. That was rejected as "same copied design". Plan a distinct concept per product that fits that product. Examples that worked:
+  - Arch hero photo with a big faded pack number ("04") behind the copy, a "Save x%" sticker, and a price card.
+  - Magazine layout: one tall arched hero shot, a stacked row of colour swatches cut from other single shots, and a ribbon "Save" tag hanging from the top edge.
+  - "A bra for every day": a 3 x 2 grid of single shots labelled MON to SAT, with a big "6 in one pack" badge where the tiles meet.
+  - Bold-number layout: a huge "50% OFF" as the hero, three photo bubbles of different sizes, a strip of extra print swatches, and a deep rose reassurance bar.
+- **Use real product photos, and more than the cover image.** The first product image is usually a collage of every colour. Pull all of the product's media from Shopify (the Shopify connector, `media` on the product), look at every image, and prefer single-product shots. Use several images where the design allows (swatches, grids, bubbles), and choose the photo that best suits the planned layout.
+- **No empty space.** Fill the whole canvas with a balanced composition. Before delivering, add up where each column and photo ends and check the lower third in particular. If a band is empty, fill it with useful content such as more product swatches, sizes or reassurance, or rebalance the layout. Never leave a blank strip above the footer.
+- **Facts come from the store.** Take price, compare-at price, sizes, cup sizes and material claims from Shopify. Discount percentages and per-bra prices are worked out by rounding: say so to the owner. When a pack is sold as assorted, add a small "Prints are assorted and may vary" line if the photos show specific prints.
+
 ## Checklist before delivering
 
 1. Logo unchanged, on an allowed background, large enough.
 2. No dark mode, no white text on `#E82888`, no pink body text.
 3. Headlines Playfair Display, everything else Plus Jakarta Sans.
 4. Tone warm and non-suggestive, prices in `Rs.` format.
+5. Posts and ads: modern and creative, unique per product, real single-product photos (more than one where it fits), Facebook ads 1:1, no empty bands anywhere on the canvas.
